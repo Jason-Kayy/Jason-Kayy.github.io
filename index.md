@@ -13,26 +13,39 @@ This portfolio showcases my programming projects, technical skills and experienc
 
 # Featured Projects
 
-
 ## Don't Look Away
-**Unity | C# | Game Jam**
+
+**Unity | C# | Game Jam | Team Project**
 
 ![Don't Look Away Gameplay](screenshots/dont-look-away.png)
 
-A first-person psychological horror game developed as part of a two-person team during a two-day game jam.
+### Project Overview
+
+A first-person psychological survival horror game developed
+by a team of two programmers during a two-day game jam.
+
+The player must restore power to an abandoned research
+facility while avoiding an entity that moves when it
+is not being observed.
 
 ### My Contributions
 
-- Developed enemy AI using a finite state machine.
-- Implemented player field-of-view detection.
-- Implemented line-of-sight and obstruction detection.
-- Integrated enemy navigation using Unity's NavMesh system.
-- Collaborated using GitHub and version control.
+- Enemy AI and finite state machine implementation.
+- Player field-of-view detection.
+- Line-of-sight and obstruction detection.
+- NavMesh-based enemy navigation.
+- Enemy attack and jumpscare mechanics.
+- Collaborative development using Git and GitHub.
 
-### Technical Features
+### Technical Skills Demonstrated
 
-The enemy freezes when observed by the player and pursues them when they look away or when their line of sight is obstructed.
-
+- Artificial intelligence
+- Finite state machines
+- Vector mathematics
+- Raycasting
+- Navigation meshes
+- Team collaboration
+- Version control
 
 ---
 
