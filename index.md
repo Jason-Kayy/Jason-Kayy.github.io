@@ -67,6 +67,8 @@ An ongoing project exploring configurable procedural dungeon generation using Bi
 
 **Unity | C# | Meta Quest 3 | XR Interaction Toolkit**
 
+![VR Retail Experience](screenshots/vr-retail.png)
+
 ### Project Overview
 
 An interactive virtual reality supermarket experience
@@ -87,6 +89,8 @@ featuring customer and staff roles.
 ## MR Retail Experience
 
 **Unity | C# | Meta Quest 3 | Mixed Reality**
+
+![MR Retail Experience](screenshots/mr-retail.png)
 
 ### Project Overview
 
@@ -110,6 +114,8 @@ user's physical environment.
 **C# | OpenTK | OpenGL | GLSL | ECS**
 
 ### Project Overview
+
+![Graphics Programming Demonstration](screenshots/graphics.png)
 
 A 3D rendering application developed during my second
 year at the University of Hull using OpenTK and OpenGL,
