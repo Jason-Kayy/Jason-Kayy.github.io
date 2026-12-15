@@ -63,17 +63,86 @@ An ongoing project exploring configurable procedural dungeon generation using Bi
 
 ---
 
-## Pathfinding and Navigation Meshes
-**MonoGame | C# | Artificial Intelligence**
+## VR Retail Experience
 
-An exploration of navigation meshes, Dijkstra's algorithm and A* pathfinding.
+**Unity | C# | Meta Quest 3 | XR Interaction Toolkit**
+
+### Project Overview
+
+An interactive virtual reality supermarket experience
+featuring customer and staff roles.
+
+### Technical Features
+
+- VR object grabbing and interaction.
+- Product stocking and shelf validation.
+- Customer and staff role management.
+- Objective and progression systems.
+- Interactive checkout system.
+- Audio and haptic feedback.
+- Teleportation and VR locomotion.
 
 ---
 
-## Behaviour Trees
-**MonoGame | C# | Artificial Intelligence**
+## MR Retail Experience
 
-A reusable behaviour tree system demonstrating intelligent agent decision-making.
+**Unity | C# | Meta Quest 3 | Mixed Reality**
+
+### Project Overview
+
+A mixed reality retail experience that integrates
+virtual products and interactive systems into the
+user's physical environment.
+
+### Technical Features
+
+- Full-colour passthrough.
+- Hand tracking and interaction.
+- Spatial anchors with saving and loading.
+- Real-world surface detection.
+- Environment depth and occlusion.
+- Interactive basket and checkout system.
+
+---
+
+## 3D Graphics and Rendering
+
+**C# | OpenTK | OpenGL | GLSL | ECS**
+
+### Project Overview
+
+A 3D rendering application developed during my second
+year at the University of Hull using OpenTK and OpenGL,
+without relying on a traditional game engine.
+
+The application uses an Entity Component System (ECS)
+architecture to separate entity data from system logic,
+promoting modularity, maintainability and code reuse.
+
+### Technical Features
+
+- Entity Component System (ECS) architecture.
+- Custom vertex and fragment shaders using GLSL.
+- Custom geometry construction using cone segments.
+- Ambient, diffuse and specular lighting.
+- Texture mapping and normal mapping.
+- Multiple switchable cameras.
+- Camera movement and navigation.
+- Model, view and projection matrices.
+- Object translation, rotation and scaling.
+- Rendering multiple textured objects within a 3D scene.
+
+### Skills Demonstrated
+
+- Software architecture and design patterns.
+- Low-level graphics programming.
+- Shader programming.
+- Linear algebra and 3D mathematics.
+- Geometry generation.
+- Rendering pipelines.
+- Camera systems.
+- Lighting and material implementation.
+- Modular and reusable code development.
 
 ---
 
