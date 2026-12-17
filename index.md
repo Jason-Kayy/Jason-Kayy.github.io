@@ -1,4 +1,3 @@
-
 ---
 layout: default
 ---
@@ -15,9 +14,7 @@ This portfolio showcases my programming projects, technical skills and experienc
 
 ## Shape Escape
 
-**MonoGame | C# | Artificial Intelligence | Physics Simulation**
-
-![Shape Escape Gameplay](screenshots/Final_Gameplay.png)
+**MonoGame • C# • Artificial Intelligence • Physics Simulation**
 
 ### Project Overview
 
@@ -31,7 +28,7 @@ The player must collect objects whilst avoiding aggressive and defensive enemies
 - Circle and AABB collision detection.
 - Impulse-based dynamic collision response.
 - Reusable finite state machine architecture.
-- Aggressive and defensive enemies with distinct behaviours.
+- Aggressive and defensive enemy types with distinct behaviours.
 - Raycasting and line-of-sight detection.
 - Utility AI for dynamic behaviour selection.
 - Spatial hashing for broad-phase collision detection.
@@ -59,11 +56,21 @@ Spatial hashing reduced the average number of collision checks by 98.4%. However
 
 ## Don't Look Away
 
-**Unity | C# | Game Jam | Team Project**
+**Unity • C# • Game Jam • Team Project**
+
+### Project Overview
+
+A first-person psychological survival horror game developed by a team of two programmers during a game jam.
+
+The player must restore power to an abandoned research facility while avoiding an entity that moves when it is not being observed.
+
+[Play Don't Look Away on itch.io](https://quantum-dynamics-studios.itch.io/dont-look-away)
 
 ### Development and Gameplay Screenshots
 
-![Don't Look Away Gameplay](screenshots/dont-look-away.png)
+#### Development Environment
+
+![Don't Look Away Development](screenshots/dont-look-away.png)
 
 #### Entity Rig
 
@@ -77,12 +84,6 @@ Spatial hashing reduced the average number of collision checks by 98.4%. However
 
 ![Death Screen](screenshots/death-screen.png)
 
-### Project Overview
-
-A first-person psychological survival horror game developed by a team of two programmers during a two-day game jam.
-
-The player must restore power to an abandoned research facility while avoiding an entity that moves when it is not being observed.
-
 ### My Contributions
 
 - Enemy AI and finite state machine implementation.
@@ -90,6 +91,7 @@ The player must restore power to an abandoned research facility while avoiding a
 - Line-of-sight and obstruction detection.
 - NavMesh-based enemy navigation.
 - Enemy attack and jumpscare mechanics.
+- Reusable gameplay interaction systems.
 - Collaborative development using Git and GitHub.
 
 ### Technical Skills Demonstrated
@@ -106,7 +108,7 @@ The player must restore power to an abandoned research facility while avoiding a
 
 ## VR Retail Experience
 
-**Unity | C# | Meta Quest 3 | XR Interaction Toolkit**
+**Unity • C# • Meta Quest 3 • XR Interaction Toolkit**
 
 ![VR Retail Experience](screenshots/vr-retail.png)
 
@@ -128,7 +130,7 @@ An interactive virtual reality supermarket experience featuring customer and sta
 
 ## MR Retail Experience
 
-**Unity | C# | Meta Quest 3 | Mixed Reality**
+**Unity • C# • Meta Quest 3 • Mixed Reality**
 
 ![MR Retail Experience](screenshots/mr-retail.png)
 
@@ -149,7 +151,7 @@ A mixed reality retail experience that integrates virtual products and interacti
 
 ## 3D Graphics and Rendering
 
-**C# | OpenTK | OpenGL | GLSL | ECS**
+**C# • OpenTK • OpenGL • GLSL • ECS**
 
 ![Graphics Programming Demonstration](screenshots/graphics.png)
 
@@ -190,7 +192,7 @@ The application uses an Entity Component System (ECS) architecture to separate e
 
 ## Procedural Dungeon Generator
 
-**MonoGame | C# | Honours Project**
+**MonoGame • C# • Honours Project**
 
 An ongoing final-year honours project investigating configurable procedural dungeon generation using Binary Space Partitioning (BSP).
 
@@ -250,6 +252,7 @@ The project aims to explore how configurable generation parameters influence dun
 - Visual Studio 2022
 - MonoGame Content Pipeline
 - Git and GitHub
+- LazyGit
 
 ---
 
@@ -263,6 +266,6 @@ Games Programming – Final Year
 
 # Contact
 
-- [GitHub Profile](https://github.com/Jason-kay)
+- [GitHub Profile](https://github.com/Jason-Kayy)
 
 I am interested in graduate opportunities within games programming, particularly gameplay, artificial intelligence and simulation programming.
