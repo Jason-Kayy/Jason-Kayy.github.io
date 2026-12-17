@@ -13,6 +13,50 @@ This portfolio showcases my programming projects, technical skills and experienc
 
 # Featured Projects
 
+## Shape Escape
+
+**MonoGame | C# | Artificial Intelligence | Physics Simulation**
+
+![Shape Escape Gameplay](screenshots/Final_Gameplay.png)
+
+### Project Overview
+
+A 2D survival game independently developed during my final year at the University of Hull, focusing on physics simulation, artificial intelligence and reusable software architecture.
+
+The player must collect objects whilst avoiding aggressive and defensive enemies within an arena containing static and moving obstacles.
+
+### Technical Features
+
+- Force-based movement using acceleration, velocity and mass.
+- Circle and AABB collision detection.
+- Impulse-based dynamic collision response.
+- Reusable finite state machine architecture.
+- Aggressive and defensive enemies with distinct behaviours.
+- Raycasting and line-of-sight detection.
+- Utility AI for dynamic behaviour selection.
+- Spatial hashing for broad-phase collision detection.
+- Performance benchmarking and stress testing.
+- Resolution-independent rendering and fullscreen support.
+- Developer tools for visualising AI decisions and collision statistics.
+
+### Performance Evaluation
+
+Implemented and evaluated spatial hashing against brute-force collision detection using a stress test containing 206 circular physics bodies.
+
+Spatial hashing reduced the average number of collision checks by 98.4%. However, benchmarking identified that its additional computational overhead made brute-force collision detection faster at the tested object counts.
+
+### Skills Demonstrated
+
+- Gameplay programming.
+- Artificial intelligence and decision-making systems.
+- Physics simulation and collision mathematics.
+- Algorithm design and performance evaluation.
+- Object-oriented programming.
+- Generic programming and reusable class libraries.
+- Debugging and software testing.
+
+---
+
 ## Don't Look Away
 
 **Unity | C# | Game Jam | Team Project**
@@ -21,12 +65,9 @@ This portfolio showcases my programming projects, technical skills and experienc
 
 ### Project Overview
 
-A first-person psychological survival horror game developed
-by a team of two programmers during a two-day game jam.
+A first-person psychological survival horror game developed by a team of two programmers during a two-day game jam.
 
-The player must restore power to an abandoned research
-facility while avoiding an entity that moves when it
-is not being observed.
+The player must restore power to an abandoned research facility while avoiding an entity that moves when it is not being observed.
 
 ### My Contributions
 
@@ -39,27 +80,13 @@ is not being observed.
 
 ### Technical Skills Demonstrated
 
-- Artificial intelligence
-- Finite state machines
-- Vector mathematics
-- Raycasting
-- Navigation meshes
-- Team collaboration
-- Version control
-
----
-
-## Shape Escape
-**MonoGame | C# | Simulation and AI**
-
-A 2D survival game designed to demonstrate physics simulation, collision detection and intelligent enemy behaviour.
-
----
-
-## Procedural Dungeon Generator
-**MonoGame | C# | Honours Project**
-
-An ongoing project exploring configurable procedural dungeon generation using Binary Space Partitioning (BSP).
+- Artificial intelligence.
+- Finite state machines.
+- Vector mathematics.
+- Raycasting.
+- Navigation meshes.
+- Team collaboration.
+- Version control.
 
 ---
 
@@ -71,8 +98,7 @@ An ongoing project exploring configurable procedural dungeon generation using Bi
 
 ### Project Overview
 
-An interactive virtual reality supermarket experience
-featuring customer and staff roles.
+An interactive virtual reality supermarket experience featuring customer and staff roles.
 
 ### Technical Features
 
@@ -94,9 +120,7 @@ featuring customer and staff roles.
 
 ### Project Overview
 
-A mixed reality retail experience that integrates
-virtual products and interactive systems into the
-user's physical environment.
+A mixed reality retail experience that integrates virtual products and interactive systems into the user's physical environment.
 
 ### Technical Features
 
@@ -113,17 +137,13 @@ user's physical environment.
 
 **C# | OpenTK | OpenGL | GLSL | ECS**
 
-### Project Overview
-
 ![Graphics Programming Demonstration](screenshots/graphics.png)
 
-A 3D rendering application developed during my second
-year at the University of Hull using OpenTK and OpenGL,
-without relying on a traditional game engine.
+### Project Overview
 
-The application uses an Entity Component System (ECS)
-architecture to separate entity data from system logic,
-promoting modularity, maintainability and code reuse.
+A 3D rendering application developed during my second year at the University of Hull using OpenTK and OpenGL, without relying on a traditional game engine.
+
+The application uses an Entity Component System (ECS) architecture to separate entity data from system logic, promoting modularity, maintainability and code reuse.
 
 ### Technical Features
 
@@ -152,19 +172,84 @@ promoting modularity, maintainability and code reuse.
 
 ---
 
+# Current Projects
+
+## Procedural Dungeon Generator
+
+**MonoGame | C# | Honours Project**
+
+An ongoing final-year honours project investigating configurable procedural dungeon generation using Binary Space Partitioning (BSP).
+
+The project aims to explore how configurable generation parameters influence dungeon layouts, room distribution, corridor connectivity and generation performance.
+
+**Status:** Research and development.
+
+---
+
 # Technical Skills
+
+### Languages and Frameworks
 
 - C#
 - Unity
 - MonoGame
+- OpenTK
+- OpenGL
+- GLSL
+
+### Programming and Software Architecture
+
 - Object-Oriented Programming
-- Artificial Intelligence
-- Physics and Simulation
-- Procedural Generation
+- Generic Programming
+- Entity Component Systems
+- Reusable Class Libraries
+- Software Design Patterns
+
+### Artificial Intelligence
+
+- Finite State Machines
+- Behaviour Trees
+- Utility AI
+- A* Pathfinding
+- Dijkstra's Algorithm
+- Navigation Meshes
+- Raycasting and Line-of-Sight Detection
+
+### Physics and Simulation
+
+- Force-Based Movement
+- Collision Detection and Response
+- Spatial Hashing
+- Vector Mathematics
+- Performance Benchmarking
+
+### Graphics and Immersive Technologies
+
+- Shader Programming
+- 3D Rendering
+- Virtual Reality
+- Mixed Reality
+- XR Interaction Toolkit
+
+### Development Tools
+
+- Visual Studio 2022
+- MonoGame Content Pipeline
 - Git and GitHub
+- LazyGit
+
+---
+
+# Education
+
+**University of Hull**
+
+Games Programming – Final Year
 
 ---
 
 # Contact
 
-GitHub and contact links coming soon.
+- [GitHub Profile](https://github.com/Jason-kay)
+
+I am interested in graduate opportunities within games programming, particularly gameplay, artificial intelligence and simulation programming.
