@@ -14,6 +14,8 @@ This portfolio showcases my programming projects, technical skills and experienc
 
 ## Shape Escape
 
+![Shape Escape Gameplay](screenshots/Final_Gameplay.png)
+
 **MonoGame • C# • Artificial Intelligence • Physics Simulation**
 
 ### Project Overview
