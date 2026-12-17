@@ -61,7 +61,21 @@ Spatial hashing reduced the average number of collision checks by 98.4%. However
 
 **Unity | C# | Game Jam | Team Project**
 
+### Development and Gameplay Screenshots
+
 ![Don't Look Away Gameplay](screenshots/dont-look-away.png)
+
+#### Entity Rig
+
+![Entity Rig](screenshots/entity-rig.png)
+
+#### First-Person Gameplay
+
+![In-Game Player Perspective](screenshots/in-game-pov.png)
+
+#### Death Screen
+
+![Death Screen](screenshots/death-screen.png)
 
 ### Project Overview
 
@@ -236,7 +250,6 @@ The project aims to explore how configurable generation parameters influence dun
 - Visual Studio 2022
 - MonoGame Content Pipeline
 - Git and GitHub
-- LazyGit
 
 ---
 
